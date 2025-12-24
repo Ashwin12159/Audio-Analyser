@@ -1,0 +1,73 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+dist/
+
+# Go build artifacts
+*.o
+*.a
+*.out
+/server
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Go workspace file
+go.work
+
+# Environment files (keep template)
+.env.local
+.env.production
+.env.staging
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Log files
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Downloaded files
+downloads/
+PCAPDownloader/*.txt
+PCAPDownloader/envs/
+
+# Air live reload
+.air.toml
+tmp/
+
+# Docker
+.dockerignore
+
+# Production deployment files
+Dockerfile
+docker-compose.prod.yml
+deploy.sh
+Makefile
+README.production.md
+.env

@@ -1,0 +1,21 @@
+# /etc/systemd/system/go-http-server.service
+[Unit]
+Description=Go HTTP Server for PCAP Logs
+After=network.target
+
+[Service]
+Type=simple
+User=ashwinm
+WorkingDirectory=/home/ashwinm/funStuffs
+ExecStart=/home/ashwinm/funStuffs/server
+Environment=SERVER_PORT=8000
+Environment=SSH_KEY_PATH=/home/ashwinm/.ssh/id_ecdsa
+Environment=UAT_HOST=54.159.106.24
+Environment=UAT_PORT=2224
+Environment=UAT_USER=admin
+Environment=LOGS_PATH=/tcpdump/rotate/proxy1/
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  go-http-server:
+    buil.
+    ports:
+      - "${SERVER_PORT:-8000}:${SERVER_PORT:-8000}"
+    environment:
+      - SERVER_PORT=${SERVER_PORT:-8000}
+      - SSH_KEY_PATH=${SSH_KEY_PATH:-/home/ashwinm/.ssh/id_ecdsa}
+      - UAT_HOST=${UAT_HOST:-54.159.106.24}
+      - UAT_PORT=${UAT_PORT:-2224}
+      - UAT_USER=${UAT_USER:-admin}
+      - LOGS_PATH=${LOGS_PATH:-/tcpdump/rotate/proxy1/}
+    volumes:
+      - ${SSH_KEY_PATH:-/home/ashwinm/.ssh/id_ecdsa}:/app/ssh_key:ro
+    env_file:
+      - .env
